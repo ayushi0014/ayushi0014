@@ -6,7 +6,6 @@
   <br />
 🌟 Languages I love to code in Golang, C/C++, Java, JavaScript <br/>
 🖌️ Love to draw and sketch.<br/>
-⚡ Fun fact: In a complicated relationship with codes written by me.<br/>
 
 <br/>
 <p align="center">
